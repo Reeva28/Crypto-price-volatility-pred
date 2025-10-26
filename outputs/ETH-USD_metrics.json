@@ -1,0 +1,17 @@
+{
+  "random_forest": {
+    "rmse": 0.23150392240526227,
+    "mae": 0.17094227636467801,
+    "directional_accuracy": 0.4927536231884058
+  },
+  "linear_regression": {
+    "rmse": 0.22409268116128975,
+    "mae": 0.17485599842142566,
+    "directional_accuracy": 0.4927536231884058
+  },
+  "lstm": {
+    "rmse": 0.2875219549288292,
+    "mae": 0.22351723389882208,
+    "directional_accuracy": 0.463768115942029
+  }
+}

@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+requests
+scikit-learn
+matplotlib
+joblib
+yfinance
+tensorflow
+yfinance
